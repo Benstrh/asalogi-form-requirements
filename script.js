@@ -33,7 +33,7 @@ console.log(missingNumber);
 const findMissingNum = function (arr = []) {
   const missingNum = []; // kita buat variable missing number
 
-  // for loop untuk mapping setiap value dari numbers[], apabila value numbers itu tidak mempunya value dari index looping (1-100), maka kita simpan index value ke dalam array missingNum[]
+  // for loop untuk mapping setiap value dari arr[], apabila value arr itu tidak mempunya value dari index looping (1-100), maka kita simpan index value ke dalam array missingNum[]
   for (let i = 1; i <= 100; i++) {
     if (!arr.includes(i)) {
       missingNum.push(i);
